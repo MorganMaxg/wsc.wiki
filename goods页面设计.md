@@ -1,1 +1,15 @@
-Welcome to the wsc wiki!
+商品详情页数据结构设计
+{
+“good_id”:“good20190101”,//商品唯一标识
+“good_style”:[
+        {
+            “good20190101_code”:"width",//宽
+            "good20190101_value":10,//10cm
+        },
+        {
+            “good20190101_code”:"length",//长
+            "good20190101_value":10,//10cm
+        },
+    ],//商品样式
+“num”:5//购买数量5
+}
